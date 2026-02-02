@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CIS\\API\\Api_withpart\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{95622515-AF1F-4B96-8C6C-435F9090D5A6}|Api_withpart\\Api_withpart.csproj|d:\\cis\\api\\api_withpart\\api_withpart\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95622515-AF1F-4B96-8C6C-435F9090D5A6}|Api_withpart\\Api_withpart.csproj|solutionrelative:api_withpart\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95622515-AF1F-4B96-8C6C-435F9090D5A6}|Api_withpart\\Api_withpart.csproj|d:\\cis\\api\\api_withpart\\api_withpart\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95622515-AF1F-4B96-8C6C-435F9090D5A6}|Api_withpart\\Api_withpart.csproj|solutionrelative:api_withpart\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95622515-AF1F-4B96-8C6C-435F9090D5A6}|Api_withpart\\Api_withpart.csproj|d:\\cis\\api\\api_withpart\\api_withpart\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95622515-AF1F-4B96-8C6C-435F9090D5A6}|Api_withpart\\Api_withpart.csproj|solutionrelative:api_withpart\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95622515-AF1F-4B96-8C6C-435F9090D5A6}|Api_withpart\\Api_withpart.csproj|d:\\cis\\api\\api_withpart\\api_withpart\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{95622515-AF1F-4B96-8C6C-435F9090D5A6}|Api_withpart\\Api_withpart.csproj|solutionrelative:api_withpart\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95622515-AF1F-4B96-8C6C-435F9090D5A6}|Api_withpart\\Api_withpart.csproj|d:\\cis\\api\\api_withpart\\api_withpart\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95622515-AF1F-4B96-8C6C-435F9090D5A6}|Api_withpart\\Api_withpart.csproj|solutionrelative:api_withpart\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95622515-AF1F-4B96-8C6C-435F9090D5A6}|Api_withpart\\Api_withpart.csproj|d:\\cis\\api\\api_withpart\\api_withpart\\helpers\\jwt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95622515-AF1F-4B96-8C6C-435F9090D5A6}|Api_withpart\\Api_withpart.csproj|solutionrelative:api_withpart\\helpers\\jwt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95622515-AF1F-4B96-8C6C-435F9090D5A6}|Api_withpart\\Api_withpart.csproj|d:\\cis\\api\\api_withpart\\api_withpart\\models\\authmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95622515-AF1F-4B96-8C6C-435F9090D5A6}|Api_withpart\\Api_withpart.csproj|solutionrelative:api_withpart\\models\\authmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95622515-AF1F-4B96-8C6C-435F9090D5A6}|Api_withpart\\Api_withpart.csproj|d:\\cis\\api\\api_withpart\\api_withpart\\dto\\login_dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95622515-AF1F-4B96-8C6C-435F9090D5A6}|Api_withpart\\Api_withpart.csproj|solutionrelative:api_withpart\\dto\\login_dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95622515-AF1F-4B96-8C6C-435F9090D5A6}|Api_withpart\\Api_withpart.csproj|d:\\cis\\api\\api_withpart\\api_withpart\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95622515-AF1F-4B96-8C6C-435F9090D5A6}|Api_withpart\\Api_withpart.csproj|solutionrelative:api_withpart\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95622515-AF1F-4B96-8C6C-435F9090D5A6}|Api_withpart\\Api_withpart.csproj|d:\\cis\\api\\api_withpart\\api_withpart\\dto\\register_dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95622515-AF1F-4B96-8C6C-435F9090D5A6}|Api_withpart\\Api_withpart.csproj|solutionrelative:api_withpart\\dto\\register_dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95622515-AF1F-4B96-8C6C-435F9090D5A6}|Api_withpart\\Api_withpart.csproj|d:\\cis\\api\\api_withpart\\api_withpart\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95622515-AF1F-4B96-8C6C-435F9090D5A6}|Api_withpart\\Api_withpart.csproj|solutionrelative:api_withpart\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95622515-AF1F-4B96-8C6C-435F9090D5A6}|Api_withpart\\Api_withpart.csproj|d:\\cis\\api\\api_withpart\\api_withpart\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95622515-AF1F-4B96-8C6C-435F9090D5A6}|Api_withpart\\Api_withpart.csproj|solutionrelative:api_withpart\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\CIS\\API\\Api_withpart\\Api_withpart\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Api_withpart\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "D:\\CIS\\API\\Api_withpart\\Api_withpart\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Api_withpart\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T12:50:10.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Login_dto.cs",
+              "DocumentMoniker": "D:\\CIS\\API\\Api_withpart\\Api_withpart\\DTO\\Login_dto.cs",
+              "RelativeDocumentMoniker": "Api_withpart\\DTO\\Login_dto.cs",
+              "ToolTip": "D:\\CIS\\API\\Api_withpart\\Api_withpart\\DTO\\Login_dto.cs",
+              "RelativeToolTip": "Api_withpart\\DTO\\Login_dto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T12:16:29.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\CIS\\API\\Api_withpart\\Api_withpart\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Api_withpart\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\CIS\\API\\Api_withpart\\Api_withpart\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Api_withpart\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAIwBIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T23:15:21.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Register_dto.cs",
+              "DocumentMoniker": "D:\\CIS\\API\\Api_withpart\\Api_withpart\\DTO\\Register_dto.cs",
+              "RelativeDocumentMoniker": "Api_withpart\\DTO\\Register_dto.cs",
+              "ToolTip": "D:\\CIS\\API\\Api_withpart\\Api_withpart\\DTO\\Register_dto.cs",
+              "RelativeToolTip": "Api_withpart\\DTO\\Register_dto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T22:23:41.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthModel.cs",
+              "DocumentMoniker": "D:\\CIS\\API\\Api_withpart\\Api_withpart\\Models\\AuthModel.cs",
+              "RelativeDocumentMoniker": "Api_withpart\\Models\\AuthModel.cs",
+              "ToolTip": "D:\\CIS\\API\\Api_withpart\\Api_withpart\\Models\\AuthModel.cs",
+              "RelativeToolTip": "Api_withpart\\Models\\AuthModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T22:18:31.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\CIS\\API\\Api_withpart\\Api_withpart\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Api_withpart\\Services\\AuthService.cs",
+              "ToolTip": "D:\\CIS\\API\\Api_withpart\\Api_withpart\\Services\\AuthService.cs",
+              "RelativeToolTip": "Api_withpart\\Services\\AuthService.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAQwHQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T22:14:30.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "D:\\CIS\\API\\Api_withpart\\Api_withpart\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Api_withpart\\Services\\IAuthService.cs",
+              "ToolTip": "D:\\CIS\\API\\Api_withpart\\Api_withpart\\Services\\IAuthService.cs",
+              "RelativeToolTip": "Api_withpart\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T22:14:13.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "JWT.cs",
+              "DocumentMoniker": "D:\\CIS\\API\\Api_withpart\\Api_withpart\\Helpers\\JWT.cs",
+              "RelativeDocumentMoniker": "Api_withpart\\Helpers\\JWT.cs",
+              "ToolTip": "D:\\CIS\\API\\Api_withpart\\Api_withpart\\Helpers\\JWT.cs",
+              "RelativeToolTip": "Api_withpart\\Helpers\\JWT.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T22:03:41.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CIS\\API\\Api_withpart\\Api_withpart\\Program.cs",
+              "RelativeDocumentMoniker": "Api_withpart\\Program.cs",
+              "ToolTip": "D:\\CIS\\API\\Api_withpart\\Api_withpart\\Program.cs",
+              "RelativeToolTip": "Api_withpart\\Program.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAmwFQAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T21:54:55.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\CIS\\API\\Api_withpart\\Api_withpart\\appsettings.json",
+              "RelativeDocumentMoniker": "Api_withpart\\appsettings.json",
+              "ToolTip": "D:\\CIS\\API\\Api_withpart\\Api_withpart\\appsettings.json",
+              "RelativeToolTip": "Api_withpart\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-01T21:53:57.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "D:\\CIS\\API\\Api_withpart\\Api_withpart\\Models\\AppUser.cs",
+              "RelativeDocumentMoniker": "Api_withpart\\Models\\AppUser.cs",
+              "ToolTip": "D:\\CIS\\API\\Api_withpart\\Api_withpart\\Models\\AppUser.cs",
+              "RelativeToolTip": "Api_withpart\\Models\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T21:49:29.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppDbcontext.cs",
+              "DocumentMoniker": "D:\\CIS\\API\\Api_withpart\\Api_withpart\\Data\\AppDbcontext.cs",
+              "RelativeDocumentMoniker": "Api_withpart\\Data\\AppDbcontext.cs",
+              "ToolTip": "D:\\CIS\\API\\Api_withpart\\Api_withpart\\Data\\AppDbcontext.cs",
+              "RelativeToolTip": "Api_withpart\\Data\\AppDbcontext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T21:48:23.129Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
